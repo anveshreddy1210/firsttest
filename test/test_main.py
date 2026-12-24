@@ -17,7 +17,10 @@ class HelloWorldTests(unittest.TestCase):
         with redirect_stdout(output):
             main()
 
-        self.assertEqual(output.getvalue(), "Hello, World!\n")
+        self.assertEqual(
+            output.getvalue(),
+            "Hello, World!\nHello, World3!\n",
+        )
 
     def test_main_returns_none(self):
         output = io.StringIO()
